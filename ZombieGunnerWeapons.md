@@ -9,20 +9,32 @@
 Root element is expected to be an array `[]` which contains all loadout entries `{}` inside. For example:
 ```json
 [
-  {
-    "weight": 15,
-    "gun": "weaponID",
-    "ammo": "materialID"
-  },
-  {
-    "weight": 30,
-    "gun": "weaponID",
-    "ammo": [
-      "easyDifficultyMaterialID",
-      "normalDifficultyMaterialID",
-      "hardDifficultyMaterialID"
-    ]
-  }
+    {
+        "weight": 15,
+        "gun": "weaponID",
+        "color": "ffffff",
+        "firerate": 20,
+        "ammo": "materialID"
+    },
+    {
+        "weight": 30,
+        "gun": "weaponID",
+        "color": [
+            "00ff00",
+            "ffff00",
+            "ff0000"
+        ],
+        "firerate": [
+            3,
+            6,
+            9
+        ],
+        "ammo": [
+            "easyDifficultyMaterialID",
+            "normalDifficultyMaterialID",
+            "hardDifficultyMaterialID"
+        ]
+    }
 ]
 ```
 
