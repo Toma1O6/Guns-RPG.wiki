@@ -40,4 +40,5 @@ This should be self explanatory. This property defines which gun will be used by
 
 ### Ammo
 This should be also self explanatory. Defines which ammo material will be used by entity.
-However ammo material can also depend on difficulty. See the [Example](https://github.com/Toma1O6/Guns-RPG/wiki/ZombieGunnerWeapons#File-Structure) for more details.
+However ammo material can also depend on difficulty. See the [Example](https://github.com/Toma1O6/Guns-RPG/wiki/ZombieGunnerWeapons#File-Structure) for more details. <br />
+**Make sure the material is compatible with your weapon (i.e. pistols cannot use rocket materials) otherwise the entry will be ignored!**
