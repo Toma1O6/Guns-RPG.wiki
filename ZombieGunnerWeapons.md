@@ -19,15 +19,11 @@ Root element is expected to be an array `[]` which contains all loadout entries 
     {
         "weight": 30,
         "gun": "weaponID",
-        "color": [
-            "00ff00",
-            "ffff00",
-            "ff0000"
-        ],
+        "color": "00ff00",
         "firerate": [
-            3,
+            9,
             6,
-            9
+            3
         ],
         "ammo": [
             "easyDifficultyMaterialID",
