@@ -32,7 +32,12 @@ Defines propability that this entry will be picked from entry pool. <br />
 > Bigger value = Bigger chance
 
 How to calculate selection percentage? <br />
-`% = (weight / totalWeightSum) * 100`. <br />
+```
+totalWeight = sum of all weights in the file.
+weight = your picked weight.
+
+% = (weight / totalWeight) * 100
+```
 For those curious, there's the [class](https://github.com/Toma1O6/Guns-RPG/blob/1.16.5/src/main/java/dev/toma/gunsrpg/util/math/WeightedRandom.java#L21) which handles the weight selection logic.
 
 ### Gun
