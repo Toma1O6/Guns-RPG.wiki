@@ -27,3 +27,6 @@
 `gunsrpg:kar98k`<br />
 `gunsrpg:winchester`<br />
 `gunsrpg:awm`<br />
+- Specials <br />
+`gunsrpg:grenade_launcher`<br />
+`gunsrpg:rocket_launcher`<br />
