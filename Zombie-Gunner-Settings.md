@@ -82,18 +82,20 @@ resultDamage = initialDamage * damageMultipler
 
 ### Inaccuracy
 Key: `inaccuracy`<br />
-Determines biggest projectile trajectory offset from target in degrees.
+Determines biggest projectile trajectory offset from target in degrees. <br />
+For inaccuracy calculation, see [this article](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#accuracy-calculation).
 
 ### Accuracy bonus
 Key: `accuracyBonus`<br />
-Reduces inaccuracy value based on difficulty. The value represents single step in inaccuracy reduction.<br />
-
-***Inaccuracy calculation*** <br />
-
+Reduces inaccuracy value based on difficulty. The value represents single step in inaccuracy reduction. For more details, go to [this article](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#accuracy-calculation).
 
 ***
-# 
-## Weight
+## Loadout properties
+Property key: `loadouts` <br />
+Property value: Array of loadouts defined in object structure.
+
+## Loadout property values
+### Weight
 Defines propability that this entry will be picked from entry pool. <br />
 > Bigger value = Bigger chance
 
@@ -106,16 +108,38 @@ weight = your picked weight.
 ```
 For those curious, there's the [class](https://github.com/Toma1O6/Guns-RPG/blob/1.16.5/src/main/java/dev/toma/gunsrpg/util/math/WeightedRandom.java#L21) which handles the weight selection logic.
 
-## Gun
+### Gun
 This should be self explanatory. This property defines which gun will be used by entity.
 
-## Ammo
-This should be also self explanatory. Defines which ammo material will be used by entity.
-However ammo material can also depend on difficulty. See the [Example](https://github.com/Toma1O6/Guns-RPG/wiki/ZombieGunnerWeapons#File-Structure) for more details. <br />
-**Make sure the material is compatible with your weapon (i.e. pistols cannot use rocket materials) otherwise the entry will be ignored!**
+### Magazine
+
+### Reload time
+
+### Firerate
+
+### Ammo
+
+### Cap color
+
+### Shoot task
+
+***
+
+## Shoot task properties
+Property key: `shootTask` <br />
+Property value: Set of properties which directly influence AI from entity loadout.
+
+## Shoot task property values
+### Inaccuracy
+### Accuracy bonus
+### Damage multiplier
+### Burst size
+### Burst delay
 
 # Implementation details
 ## Difficulty based properties
+Work in progress
+
 ## Accuracy calculation
 Let's define values:<br />
 ```java
