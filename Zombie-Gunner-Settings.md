@@ -72,6 +72,14 @@ Loadouts element contains set of all available loadouts, which are applied on zo
 Property key: `globalProps` <br />
 Property value: object `{}` containing set of properties defined below
 
+### Mandatory properties
+- `damageMultiplier`
+- `inaccuracy`
+- `accuracyBonus`
+
+### Optional properties
+*Element doesn't contain any optional properties*
+
 ## Global property values
 ### Damage multiplier
 Key: `damageMultiplier` <br />
@@ -93,6 +101,18 @@ Reduces inaccuracy value based on difficulty. The value represents single step i
 ## Loadout properties
 Property key: `loadouts` <br />
 Property value: Array of loadouts defined in object structure.
+
+### Mandatory properties
+- `weight`
+- `gun`
+- `magazine`
+- `reloadTime`
+- `firerate`
+- `ammo`
+
+### Optional properties
+- `capColor` -> when undefined, no color is applied
+- `shootTask` -> when undefined, global properties are used
 
 ## Loadout property values
 ### Weight
@@ -128,6 +148,16 @@ This should be self explanatory. This property defines which gun will be used by
 ## Shoot task properties
 Property key: `shootTask` <br />
 Property value: Set of properties which directly influence AI from entity loadout.
+
+### Mandatory properties
+*Element doesn't contain any mandatory properties*
+
+### Optional properties
+- `inaccuracy` -> when undefined, value is taken from global properties
+- `accuracyBonus` -> when undefined, value is taken from global properties
+- `damageMultiplier` -> when undefined, value is taken from global properties
+- `burstSize` -> when undefined, value is equal to `magazine` property
+- `burstDelay` -> when undefined, value is equal to `firerate` property
 
 ## Shoot task property values
 ### Inaccuracy
