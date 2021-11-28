@@ -1,12 +1,19 @@
-## Important links
+# Important links
 [Weapon IDs](https://github.com/Toma1O6/Guns-RPG/wiki/Weapon-IDs)<br />
 [Material IDs](https://github.com/Toma1O6/Guns-RPG/wiki/Material-IDs)
 
-## File path
+# File path
 `./data/gunsrpg/loadout/zombieGunnerSettings.json`
 
-## File structure
-Root element is expected to be an array `[]` which contains all loadout entries `{}` inside. For example:
+# File structure
+Root element contains 2 main configuration objects:<br />
+- [globalProps](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#global-properties) <br />
+Global props is set of global attributes which are applied on all loadouts (unless overriden by specific loadout).
+
+- [loadouts](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#loadouts) <br />
+Loadouts element contains set of all available loadouts, which are applied on zombie gunners based on their chance, which is specified by `weight` parameter.
+
+**Example file**
 ```json
 {
     "globalProps": {
@@ -60,13 +67,38 @@ Root element is expected to be an array `[]` which contains all loadout entries 
 }
 ```
 
-## Entry properties
-### Weight
+# Structure properties
+## Global properties
+Property key: `globalProps` <br />
+Property value: object `{}` containing set of properties defined below
+
+## Global property values
+### Damage multiplier
+Key: `damageMultiplier` <br />
+Determines damage multiplier which is applied to projectiles. Calculation:
+```java
+resultDamage = initialDamage * damageMultipler
+```
+
+### Inaccuracy
+Key: `inaccuracy`<br />
+Determines biggest projectile trajectory offset from target in degrees.
+
+### Accuracy bonus
+Key: `accuracyBonus`<br />
+Reduces inaccuracy value based on difficulty. The value represents single step in inaccuracy reduction.<br />
+
+***Inaccuracy calculation*** <br />
+
+
+***
+# 
+## Weight
 Defines propability that this entry will be picked from entry pool. <br />
 > Bigger value = Bigger chance
 
 How to calculate selection percentage? <br />
-```
+```java
 totalWeight = sum of all weights in the file.
 weight = your picked weight.
 
@@ -74,10 +106,37 @@ weight = your picked weight.
 ```
 For those curious, there's the [class](https://github.com/Toma1O6/Guns-RPG/blob/1.16.5/src/main/java/dev/toma/gunsrpg/util/math/WeightedRandom.java#L21) which handles the weight selection logic.
 
-### Gun
+## Gun
 This should be self explanatory. This property defines which gun will be used by entity.
 
-### Ammo
+## Ammo
 This should be also self explanatory. Defines which ammo material will be used by entity.
 However ammo material can also depend on difficulty. See the [Example](https://github.com/Toma1O6/Guns-RPG/wiki/ZombieGunnerWeapons#File-Structure) for more details. <br />
 **Make sure the material is compatible with your weapon (i.e. pistols cannot use rocket materials) otherwise the entry will be ignored!**
+
+# Implementation details
+## Difficulty based properties
+## Accuracy calculation
+Let's define values:<br />
+```java
+inaccuracy = 0.15
+accuracyBonus = 0.05
+```
+Now ingame are 3 difficulties which allow hostile mob spawning - `Easy`, `Normal`, `Hard`. So we assign index to each difficulty like this:
+| Difficulty | Index |
+|------------|-------|
+| Easy       | 1     |
+| Normal     | 2     |
+| Hard       | 3     |
+
+Now we have everything we want. So now we can calculate final inaccuracy value which will be used.
+```java
+// Values
+inaccuracy = 0.15
+accuracyBonus = 0.05
+difficultyIndex = 2
+// Result
+finalInaccuracy = inaccuracy - (difficultyIndex * accuracyBonus)
+```
+And that's it, nothing else needs to be done.
+> If inaccuracy is smaller or equal 0 that means zombie gunner will have perfect accuracy
