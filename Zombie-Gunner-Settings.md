@@ -167,14 +167,40 @@ Property value: Set of properties which directly influence AI from entity loadou
 
 ## Shoot task property values
 ### Inaccuracy
+Defines mob inaccuracy. Inaccuracy is defined as offset angle on X and Y axis in degrees.
+
 ### Accuracy bonus
+Makes mob more accurate based on difficulty. This value is multiplied by `difficulty index` and subtracted from `inaccuracy`. For more details go to [this article](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#accuracy-calculation).
+
 ### Damage multiplier
+Allows you to have complete control over mob dealt damage. Result damage is
+```java
+damage = initialDamage * multiplier
+```
+
 ### Burst size
+Allows you to specify how many rounds can be fired by mob in some timeframe. This is particularly useful for automatic weapons with small firerate values, so your mobs are not always immediately dumping their magazines into you.
+
 ### Burst delay
+Specifies delay in ticks for how long mob cannot shoot after finishing it's burst sequence.
 
 # Implementation details
-## Difficulty based properties
-Work in progress
+## Difficulty controlled property
+Difficulty controlled properties allow you to define different values for different difficulties. For example you may want the mob to use more powerful ammo on hard difficulty and less powerful one on easy difficulty. All you have to do is to implement array of values for various difficulties as property value. Example:
+```json
+"someProperty": [
+    "valueForEasyDifficulty",
+    "valueForNormalDifficulty",
+    "valueForHardDifficulty"
+]
+```
+
+## Difficulty controlled property list
+- `reloadTime`
+- `firerate`
+- `ammo`
+- `shootTask.damageMultiplier`
+- `shootTask.burstDelay`
 
 ## Accuracy calculation
 Let's define values:<br />
