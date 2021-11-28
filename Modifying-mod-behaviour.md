@@ -15,9 +15,9 @@ You can replace mod animations with your custom ones.
 Modify start gear. All players receive this gear upon their first world join.
 [More Info](https://github.com/Toma1O6/Guns-RPG/wiki)
 ***
-### Zombie gunner weapon
-Modify zombie gunner weapons, and it's ammo material.
-[More Info](https://github.com/Toma1O6/Guns-RPG/wiki/ZombieGunnerWeapons)
+### Zombie gunner settings
+Modify zombie gunner settings such as loadouts, accuracy and more.
+[More Info](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings)
 ***
 ### Smithing recipes
 Like crafting table recipes also smithing table recipes can be replaced. Find out how.
