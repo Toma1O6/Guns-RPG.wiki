@@ -132,16 +132,22 @@ For those curious, there's the [class](https://github.com/Toma1O6/Guns-RPG/blob/
 This should be self explanatory. This property defines which gun will be used by entity.
 
 ### Magazine
+Defines mob magazine capacity before it will have to reload. Value must be bigger than 0.
 
 ### Reload time
+Defines mob reload time in ticks. Value must be bigger than 0.
 
 ### Firerate
+Defines mob firerate. Firerate is defined as delay in ticks between shots. Value must be bigger than 0.
 
 ### Ammo
+Defines which ammo will be used by the mob. You need to enter valid value which is present in [Material list](https://github.com/Toma1O6/Guns-RPG/wiki/Material-IDs) and the **material must be compatible with the weapon!**
 
 ### Cap color
+Defines cap color of the mob. Value is in RGB format HEX code. You can use [this website](https://htmlcolorcodes.com/color-picker/) for HEX color picker.
 
 ### Shoot task
+Allows further AI manipulation such as burst fire, inaccuracy or damage multiplier. For more info see [Shoot task JSON structure](https://github.com/Toma1O6/Guns-RPG/wiki/Zombie-Gunner-Settings#shoot-task-properties).
 
 ***
 
