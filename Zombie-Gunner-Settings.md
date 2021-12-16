@@ -3,7 +3,7 @@
 [Material IDs](https://github.com/Toma1O6/Guns-RPG/wiki/Material-IDs)
 
 # File path
-`./data/gunsrpg/loadout/zombieGunnerSettings.json`
+`./data/gunsrpg/loadout/gunner_settings.json`
 
 # File structure
 Root element contains 2 main configuration objects:<br />
