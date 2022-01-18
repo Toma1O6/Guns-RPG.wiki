@@ -29,7 +29,7 @@ Loot configuration object contains mappings to ids defined in `categories` categ
                 "weight": 15,
                 "item": "minecraft:dirt",
                 "count": {
-                    "function": "gunsrpg:constant",
+                    "function": "gunsrpg:const",
                     "value": 16
                 }
             },
@@ -37,7 +37,7 @@ Loot configuration object contains mappings to ids defined in `categories` categ
                 "weight": 13,
                 "item": "minecraft:grass",
                 "count": {
-                    "function": "gunsrpg:range",
+                    "function": "gunsrpg:rng",
                     "min": 10,
                     "max": 16
                 }
@@ -48,7 +48,7 @@ Loot configuration object contains mappings to ids defined in `categories` categ
                 "weight": 15,
                 "item": "gunsrpg:netherite_556mm",
                 "count": {
-                    "function": "gunsrpg:range",
+                    "function": "gunsrpg:rng",
                     "min": 5,
                     "max": 15
                 }
@@ -64,3 +64,31 @@ Property key: `categories` <br />
 Property value: array `[]` containing category objects
 
 ### Category object structure
+Each category is made of two simple properties: <br />
+`id` - unique identifier for loot category <br />
+`weight` - specifies how often will be this category used compared to other categories
+
+## Loot configurations
+Property key: `lootConfiguration` <br />
+Property value: object `{}` containing mappings of loot pools for defined categories <br />
+
+All category ids defined in `categories` array must contain their mappings in this object!
+
+### Category loot pool properties
+`item` - ID of item **mandatory** <br />
+`weight` - Rarity of this loot pool entry **default: 1** <br />
+`count` - count set function **default: 1**
+
+# Count Function
+## Functions
+### Constant
+Function ID: `gunsrpg:const` <br />
+
+Uses `value` property which contains number in range from <0; 64>. Default value is `1`
+
+### Random value from interval
+Function ID: `gunsrpg:rng` <br />
+`min` property defines lower bound of interval <br />
+`max` property defines upper bound of interval <br />
+
+Resulting interval looks like this: <`min`; `max`>
