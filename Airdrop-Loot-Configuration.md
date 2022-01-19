@@ -23,6 +23,16 @@ Loot configuration object contains mappings to ids defined in `categories` categ
             "weight": 3
         }
     ],
+    "slots": [
+        {
+            "count": 3,
+            "weight": 15
+        },
+        {
+            "count": 4,
+            "weight": 15
+        }
+    ],
     "lootConfiguration": {
         "common": [
             {
