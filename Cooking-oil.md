@@ -1,0 +1,1 @@
+Cooking oil is specific item which is crafted from sunflowers on smithing table. Its used to make weapon repair kits and mainly it acts as fuel for Cooker
