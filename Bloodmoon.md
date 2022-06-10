@@ -1,0 +1,1 @@
+Bloodmoon is specific night event which happens on every 7th day. During this event hostile mobs target you on greater distances and some specific strong mobs spawn. Also mobs like Enderman, Wolf etc are always angry at you and will try to kill you
