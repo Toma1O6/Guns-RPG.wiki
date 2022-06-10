@@ -3,4 +3,4 @@ Hardcore Minecraft mod which focuses on player progression via unlocking skills 
 
 This mod adds many features such as over **300** skills, **50** custom perks, over **100** quests and much more.
 
-Proceed to [Install guide](https://install-guide-url)
+Proceed to [Install guide](https://github.com/Toma1O6/Guns-RPG/wiki/Install-guide)
