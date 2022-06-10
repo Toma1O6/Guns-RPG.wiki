@@ -3,7 +3,6 @@
 - [Install guide](https://github.com/Toma1O6/Guns-RPG/wiki/Install-guide)
 #### Items
 - [Weapons](https://github.com/Toma1O6/Guns-RPG/wiki/Weapons)
-- [Meds](https://github.com/Toma1O6/Guns-RPG/wiki/Meds)
 - [Flare](https://github.com/Toma1O6/Guns-RPG/wiki/Flare)
 - [Starter Gear](https://github.com/Toma1O6/Guns-RPG/wiki/Starter-gear)
 - [Stash detector](https://github.com/Toma1O6/Guns-RPG/wiki/Stash-detector)
