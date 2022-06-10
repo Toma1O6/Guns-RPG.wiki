@@ -1,0 +1,3 @@
+Airdrop is by default spawned every 3 days around random player. Upon spawning it will play plane sound and if you look into the sky, you should see it slowly falling down. Once it falls on the ground, it will start emitting smoke particles, so it's location is easier. It will contain randomly generated loot (capacity 9 slots).
+
+Upon airdrop spawn, there's really small chance that another airdrop will appear. However this is very rare.
