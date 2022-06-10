@@ -1,5 +1,5 @@
 #### Overview
-- Mod overview
+- [Mod overview](https://github.com/Toma1O6/Guns-RPG/wiki)
 - Install guide
 #### Items
 - Weapons
