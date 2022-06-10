@@ -1,7 +1,7 @@
-##### Overview
+#### Overview
 - Mod overview
 - Install guide
-##### Items
+#### Items
 - Weapons
 - Meds
 - Flare
@@ -10,28 +10,28 @@
 - Hammer
 - Cooking Oil
 - Point books
-##### Entities
+#### Entities
 - Zombie Gunner
 - Grenadier
 - Zombie Knight
 - Bloodmoon Golem
 - Rocket Angel
 - Mayor
-##### Skills
+#### Skills
 - Overview
-##### Perks
+#### Perks
 - Overview
-##### Quests
+#### Quests
 - Overview
 - Reputation and rewards
-##### World events
+#### World events
 - Overview
 - Airdrops
 - Bloodmoons
-##### Debuffs
+#### Debuffs
 - Mob debuffs
 - Respawn debuff
-##### For datapack makers
+#### For datapack makers
 - Custom craftings
 - Skills
 - Crates
@@ -40,5 +40,5 @@
 - Starting gear
 - Leveling
 - Crystals
-##### Addons
+#### Addons
 - Addons overview
