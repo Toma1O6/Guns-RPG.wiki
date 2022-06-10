@@ -1,6 +1,6 @@
 #### Overview
 - [Mod overview](https://github.com/Toma1O6/Guns-RPG/wiki)
-- Install guide
+- [Install guide](https://github.com/Toma1O6/Guns-RPG/wiki/Install-guide)
 #### Items
 - Weapons
 - Meds
