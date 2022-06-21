@@ -1,0 +1,1 @@
+After each death your health will be reduced to just 3 hearts. This is to prevent abuse when catching some debuff so you cannot just simply kill yourself and start with fresh character. You will have to survive for 3 minutes with this effect and after that your health will be reset to normal
