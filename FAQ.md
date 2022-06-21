@@ -11,3 +11,9 @@ This feature is fully controllable via configs, you can simple put `-1` values f
 
 ## My quest keeps failing when I cannot heal
 Your issue is most likely that you have active `naturalRegeneration` gamerule which heals you automatically. Solution is simple - either disable the rule or ignore quests with this type of condition.
+
+## Port to 1.xx.x mc version
+There are no plans of further ports due to massive amount of work needed in mod of this scale. 1.16.5 version is perfectly fine for most mods.
+
+## Include integration of X mod
+We do not plan to add integrations of other mods than JEI because we do not see any benefit in this. However feel free to suggest some mods which could use some kind of integration, but expect to hear negative answer.
