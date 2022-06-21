@@ -31,14 +31,5 @@
 #### Debuffs
 - [Mob debuffs](https://github.com/Toma1O6/Guns-RPG/wiki/Mob-debuffs)
 - [Respawn debuff](https://github.com/Toma1O6/Guns-RPG/wiki/Respawn-debuff)
-#### For datapack makers
-- Custom craftings
-- Skills
-- Crates
-- Zombie gunner loadout
-- Quests
-- Starting gear
-- Leveling
-- Crystals
 #### Addons
 - [Addons overview](https://github.com/Toma1O6/Guns-RPG/wiki/Addons-and-dependencies)
