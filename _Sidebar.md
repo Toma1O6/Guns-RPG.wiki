@@ -1,6 +1,7 @@
 #### Overview
 - [Mod overview](https://github.com/Toma1O6/Guns-RPG/wiki)
 - [Install guide](https://github.com/Toma1O6/Guns-RPG/wiki/Install-guide)
+- [FAQ](https://github.com/Toma1O6/Guns-RPG/wiki/FAQ)
 #### Items
 - [Weapons](https://github.com/Toma1O6/Guns-RPG/wiki/Weapons)
 - [Flare](https://github.com/Toma1O6/Guns-RPG/wiki/Flare)
