@@ -2,6 +2,7 @@
 Skills provide ways to further upgrades of your character and unlocking of some useful features such as access to weapons, interaction with various blocks and even increasing your quest rewards.
 
 Skill tree can be viewed in skill tree - **O** key.
+
 ![Player skill tree](https://media.forgecdn.net/attachments/470/864/player_tree.png)
 
 ### Basic functionality and levels
@@ -15,6 +16,7 @@ First weapons are unlocked at level 5. By opening the skill details you can see 
 Weapon skill tree is leveled the same way as player skill tree, but only kills scored with the weapon count towards the progress.
 
 Weapon skill tree is slightly different - no skills are linked together which means you can unlock them in random order. However unlike player skill tree, these skills can be locked again in case you change your mind. In the top right section of screen there's "Reset skills" button, which will reset skills for the currently selected weapon tree. However it will cost you 15 perk points. See [Perk wiki](https://github.com/Toma1O6/Guns-RPG/wiki/Perks) for more details about perks.
+
 ![Weapon skill tree](https://media.forgecdn.net/attachments/470/865/weapon_tree.png)
 
 ### Special skills
