@@ -3,6 +3,9 @@ Before making comment on Curseforge or new issue here on Github, please go over 
 ## I found a bug/I have a feature request
 Just leave comment on curseforge or create new GitHub issue here, we will check it.
 
+## How to instantly unlock all progression
+If you're OP on your server you can just simple execute command `/gunsrpg progression unlockAll`
+
 ## I cannot sleep
 In order to increase difficulty of gameplay with this mod, we have disabled the ability to sleep by default. However you can still change this in config if you wish. Also even with the sleep feature disabled, beds can still be used for making respawn points.
 
