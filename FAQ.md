@@ -6,6 +6,12 @@ Just leave comment on curseforge or create new GitHub issue here, we will check 
 ## How to instantly unlock all progression
 If you're OP on your server you can just simple execute command `/gunsrpg progression unlockAll`
 
+## How to change ammo type
+Sneak + R
+
+## How to unlock more ammo types
+Available ammo types are based on your weapon level. So keep using the weapon to kill mobs and eventually you will level up and unlock better ammo
+
 ## I cannot sleep
 In order to increase difficulty of gameplay with this mod, we have disabled the ability to sleep by default. However you can still change this in config if you wish. Also even with the sleep feature disabled, beds can still be used for making respawn points.
 
